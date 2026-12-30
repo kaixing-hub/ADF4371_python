@@ -1,0 +1,3212 @@
+{
+ "source": "ADF4371.space",
+ "generated_by": "tools/gen_regmap.py",
+ "registers": [
+  {
+   "addr": 0,
+   "name": "REG0000",
+   "reset": 24,
+   "width": 8,
+   "fields": [
+    {
+     "name": "SOFT_RESET",
+     "offset": 0,
+     "width": 1,
+     "enum": [
+      {
+       "name": "SOFT_RESET_0",
+       "label": "SOFT_RESET_0",
+       "value": 0
+      },
+      {
+       "name": "SOFT_RESET_1",
+       "label": "SOFT_RESET_1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "LSB_FIRST",
+     "offset": 1,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "ADDRESS_ASCENSION",
+     "offset": 2,
+     "width": 1,
+     "enum": [
+      {
+       "name": "ADD_ASCENSION_0",
+       "label": "ADD_ASCENSION_0",
+       "value": 0
+      },
+      {
+       "name": "ADD_ASCENSION_1",
+       "label": "ADD_ASCENSION_1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "SDO_ACTIVE",
+     "offset": 3,
+     "width": 1,
+     "enum": [
+      {
+       "name": "EN000",
+       "label": "EN000",
+       "value": 0
+      },
+      {
+       "name": "EN001",
+       "label": "EN001",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "SDO_ACTIVE_R",
+     "offset": 4,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "ADDRESS_ASCENSION_R",
+     "offset": 5,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "LSB_FIRST_R",
+     "offset": 6,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "SOFT_RESET_R",
+     "offset": 7,
+     "width": 1,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 1,
+   "name": "REG0001",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "RESERVED",
+     "offset": 0,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "RESERVED",
+     "offset": 1,
+     "width": 2,
+     "enum": []
+    },
+    {
+     "name": "RESERVED",
+     "offset": 3,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "RESERVED",
+     "offset": 4,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "MASTER_READBACK_CONTROL",
+     "offset": 5,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "STALLING",
+     "offset": 6,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "SINGLE_INSTRUCTION",
+     "offset": 7,
+     "width": 1,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 3,
+   "name": "REG0003",
+   "reset": null,
+   "width": 8,
+   "fields": [
+    {
+     "name": "CHIP_TYPE",
+     "offset": 0,
+     "width": 4,
+     "enum": []
+    },
+    {
+     "name": "RESERVED",
+     "offset": 4,
+     "width": 4,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 4,
+   "name": "REG0004",
+   "reset": null,
+   "width": 8,
+   "fields": [
+    {
+     "name": "PRODUCT_ID",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 5,
+   "name": "REG0005",
+   "reset": null,
+   "width": 8,
+   "fields": [
+    {
+     "name": "PRODUCT_ID",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 6,
+   "name": "REG0006",
+   "reset": null,
+   "width": 8,
+   "fields": [
+    {
+     "name": "DEVICE_REVISION",
+     "offset": 0,
+     "width": 4,
+     "enum": []
+    },
+    {
+     "name": "PRODUCT_GRADE",
+     "offset": 4,
+     "width": 4,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 12,
+   "name": "REG000C",
+   "reset": null,
+   "width": 8,
+   "fields": [
+    {
+     "name": "VENDOR_ID",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 13,
+   "name": "REG000D",
+   "reset": null,
+   "width": 8,
+   "fields": [
+    {
+     "name": "VENDOR_ID",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 16,
+   "name": "REG0010",
+   "reset": 50,
+   "width": 8,
+   "fields": [
+    {
+     "name": "BIT_INTEGER_WORD",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 17,
+   "name": "REG0011",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "BIT_INTEGER_WORD",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 18,
+   "name": "REG0012",
+   "reset": 64,
+   "width": 8,
+   "fields": [
+    {
+     "name": "RESERVED",
+     "offset": 0,
+     "width": 5,
+     "enum": []
+    },
+    {
+     "name": "PRE_SEL",
+     "offset": 5,
+     "width": 1,
+     "enum": [
+      {
+       "name": "PRE_SEL_0",
+       "label": "P = 4/5",
+       "value": 0
+      },
+      {
+       "name": "PRE_SEL_1",
+       "label": "P= 8/9",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "EN_AUTOCAL",
+     "offset": 6,
+     "width": 1,
+     "enum": [
+      {
+       "name": "EN000",
+       "label": "VCO Cal Disabled",
+       "value": 0
+      },
+      {
+       "name": "EN001",
+       "label": "VCO Cal Enabled",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 7,
+     "width": 1,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 20,
+   "name": "REG0014",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "FRAC1WORD",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 21,
+   "name": "REG0015",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "FRAC1WORD",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 22,
+   "name": "REG0016",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "FRAC1WORD",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 23,
+   "name": "REG0017",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "FRAC1WORD",
+     "offset": 0,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "FRAC2WORD",
+     "offset": 1,
+     "width": 7,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 24,
+   "name": "REG0018",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "FRAC2WORD",
+     "offset": 0,
+     "width": 7,
+     "enum": []
+    },
+    {
+     "name": "RESERVED",
+     "offset": 7,
+     "width": 1,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 25,
+   "name": "REG0019",
+   "reset": 232,
+   "width": 8,
+   "fields": [
+    {
+     "name": "MOD2WORD",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 26,
+   "name": "REG001A",
+   "reset": 3,
+   "width": 8,
+   "fields": [
+    {
+     "name": "MOD2WORD",
+     "offset": 0,
+     "width": 6,
+     "enum": []
+    },
+    {
+     "name": "PHASE_ADJ",
+     "offset": 6,
+     "width": 1,
+     "enum": [
+      {
+       "name": "PHASE_ADJ_0",
+       "label": "Phase Adjust Off",
+       "value": 0
+      },
+      {
+       "name": "PHASE_ADJ_1",
+       "label": "Phase Adjust On",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "SPARE_001A",
+     "offset": 7,
+     "width": 1,
+     "enum": [
+      {
+       "name": "PHASE_RE_0",
+       "label": "PHASE_RE_0",
+       "value": 0
+      },
+      {
+       "name": "PHASE_RE_1",
+       "label": "PHASE_RE_1",
+       "value": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "addr": 27,
+   "name": "REG001B",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "PHASE_WORD",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 28,
+   "name": "REG001C",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "PHASE_WORD",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 29,
+   "name": "REG001D",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "PHASE_WORD",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 30,
+   "name": "REG001E",
+   "reset": 72,
+   "width": 8,
+   "fields": [
+    {
+     "name": "CNTR_RESET",
+     "offset": 0,
+     "width": 1,
+     "enum": [
+      {
+       "name": "C_RESET_0",
+       "label": "Off",
+       "value": 0
+      },
+      {
+       "name": "C_RESET_1",
+       "label": "On",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 1,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "PD",
+     "offset": 2,
+     "width": 1,
+     "enum": [
+      {
+       "name": "PD_0",
+       "label": "Normal",
+       "value": 0
+      },
+      {
+       "name": "PD_1",
+       "label": "Synth Powerdown",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "PD_POL",
+     "offset": 3,
+     "width": 1,
+     "enum": [
+      {
+       "name": "EN000",
+       "label": "Negative",
+       "value": 0
+      },
+      {
+       "name": "EN001",
+       "label": "Positive",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "CP_CURRENT",
+     "offset": 4,
+     "width": 4,
+     "enum": [
+      {
+       "name": "CP_C_0",
+       "label": "0.35mA",
+       "value": 0
+      },
+      {
+       "name": "CP_C_1",
+       "label": "0.7mA",
+       "value": 1
+      },
+      {
+       "name": "CP_C_2",
+       "label": "1.05mA",
+       "value": 2
+      },
+      {
+       "name": "CP_C_3",
+       "label": "1.4mA",
+       "value": 3
+      },
+      {
+       "name": "CP_C_4",
+       "label": "1.75mA",
+       "value": 4
+      },
+      {
+       "name": "CP_C_5",
+       "label": "2.1mA",
+       "value": 5
+      },
+      {
+       "name": "CP_C_6",
+       "label": "2.45mA",
+       "value": 6
+      },
+      {
+       "name": "CP_C_7",
+       "label": "2.8mA",
+       "value": 7
+      },
+      {
+       "name": "CP_C_8",
+       "label": "3.15mA",
+       "value": 8
+      },
+      {
+       "name": "CP_C_9",
+       "label": "3.5mA",
+       "value": 9
+      },
+      {
+       "name": "CP_C_10",
+       "label": "3.85mA",
+       "value": 10
+      },
+      {
+       "name": "CP_C_11",
+       "label": "4.2mA",
+       "value": 11
+      },
+      {
+       "name": "CP_C_12",
+       "label": "4.55mA",
+       "value": 12
+      },
+      {
+       "name": "CP_C_13",
+       "label": "4.9mA",
+       "value": 13
+      },
+      {
+       "name": "CP_C_14",
+       "label": "5.25mA",
+       "value": 14
+      },
+      {
+       "name": "CP_C_15",
+       "label": "5.6mA",
+       "value": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "addr": 31,
+   "name": "REG001F",
+   "reset": 1,
+   "width": 8,
+   "fields": [
+    {
+     "name": "R_WORD",
+     "offset": 0,
+     "width": 5,
+     "enum": []
+    },
+    {
+     "name": "RESERVED",
+     "offset": 5,
+     "width": 3,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 32,
+   "name": "REG0020",
+   "reset": 20,
+   "width": 8,
+   "fields": [
+    {
+     "name": "RESERVED",
+     "offset": 0,
+     "width": 2,
+     "enum": []
+    },
+    {
+     "name": "LEV_SEL",
+     "offset": 2,
+     "width": 1,
+     "enum": [
+      {
+       "name": "LEV_SEL_0",
+       "label": "1.8V",
+       "value": 0
+      },
+      {
+       "name": "LEV_SEL_1",
+       "label": "3.3V",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "MUXOUT_EN",
+     "offset": 3,
+     "width": 1,
+     "enum": [
+      {
+       "name": "DATA_OUT",
+       "label": "Data",
+       "value": 0
+      },
+      {
+       "name": "MUX_OUT",
+       "label": "Muxout",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "MUXOUT",
+     "offset": 4,
+     "width": 4,
+     "enum": [
+      {
+       "name": "MUXOUT_0",
+       "label": "Tristate",
+       "value": 0
+      },
+      {
+       "name": "MUXOUT_1",
+       "label": "DLD",
+       "value": 1
+      },
+      {
+       "name": "MUXOUT_2",
+       "label": "CP Up",
+       "value": 2
+      },
+      {
+       "name": "MUXOUT_3",
+       "label": "CP Down",
+       "value": 3
+      },
+      {
+       "name": "MUXOUT_4",
+       "label": "R Divider Output / 2",
+       "value": 4
+      },
+      {
+       "name": "MUXOUT_5",
+       "label": "N Divider Output / 2",
+       "value": 5
+      },
+      {
+       "name": "MUXOUT_6",
+       "label": "VCO Testmodes",
+       "value": 6
+      },
+      {
+       "name": "MUXOUT_7",
+       "label": "Reserved",
+       "value": 7
+      },
+      {
+       "name": "MUXOUT_8",
+       "label": "High",
+       "value": 8
+      },
+      {
+       "name": "MUXOUT_9",
+       "label": "VCO Cal RBand/2",
+       "value": 9
+      },
+      {
+       "name": "MUXOUT_10",
+       "label": "VCO Cal NBand/2",
+       "value": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "addr": 33,
+   "name": "REG0021",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "CNTR_DIV_WORD",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 34,
+   "name": "REG0022",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "CNTR_DIV_WORD",
+     "offset": 0,
+     "width": 4,
+     "enum": []
+    },
+    {
+     "name": "RDIV2",
+     "offset": 4,
+     "width": 1,
+     "enum": [
+      {
+       "name": "RDIV2_OFF",
+       "label": "Off",
+       "value": 0
+      },
+      {
+       "name": "RDIV2_ON",
+       "label": "On",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "REF_DOUB",
+     "offset": 5,
+     "width": 1,
+     "enum": [
+      {
+       "name": "REF_DOUB_OFF",
+       "label": "Off",
+       "value": 0
+      },
+      {
+       "name": "REF_DOUB_ON",
+       "label": "On",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "REFIN_MODE",
+     "offset": 6,
+     "width": 1,
+     "enum": [
+      {
+       "name": "REFIN_M_0",
+       "label": "Single-Ended",
+       "value": 0
+      },
+      {
+       "name": "REFIN_M_1",
+       "label": "Differential",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 7,
+     "width": 1,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 35,
+   "name": "REG0023",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "RESERVED",
+     "offset": 0,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "TRACKING_FILTER_MUX_SEL",
+     "offset": 1,
+     "width": 1,
+     "enum": [
+      {
+       "name": "TFMUXSEL000",
+       "label": "Auto",
+       "value": 0
+      },
+      {
+       "name": "TFMUXSEL001",
+       "label": "Manual",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 2,
+     "width": 2,
+     "enum": []
+    },
+    {
+     "name": "CLK_DIV_MODE",
+     "offset": 4,
+     "width": 2,
+     "enum": [
+      {
+       "name": "CD_MODE_0",
+       "label": "Clk Div Off",
+       "value": 0
+      },
+      {
+       "name": "CD_MODE_1",
+       "label": "Reserved.",
+       "value": 1
+      },
+      {
+       "name": "CD_MODE_2",
+       "label": "Resync Enabled",
+       "value": 2
+      },
+      {
+       "name": "CD_MODE_3",
+       "label": "Reserved",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 6,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "RESERVED",
+     "offset": 7,
+     "width": 1,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 36,
+   "name": "REG0024",
+   "reset": 128,
+   "width": 8,
+   "fields": [
+    {
+     "name": "RESERVED",
+     "offset": 0,
+     "width": 4,
+     "enum": []
+    },
+    {
+     "name": "DIV_SEL",
+     "offset": 4,
+     "width": 3,
+     "enum": [
+      {
+       "name": "DIV_SEL_0",
+       "label": "Divide_by_1",
+       "value": 0
+      },
+      {
+       "name": "DIV_SEL_1",
+       "label": "Divide_by_2",
+       "value": 1
+      },
+      {
+       "name": "DIV_SEL_2",
+       "label": "Divide_by_4",
+       "value": 2
+      },
+      {
+       "name": "DIV_SEL_3",
+       "label": "Divide_by_8",
+       "value": 3
+      },
+      {
+       "name": "DIV_SEL_5",
+       "label": "Divide_by_16",
+       "value": 4
+      },
+      {
+       "name": "DIV_SEL_6",
+       "label": "Divide_by_32",
+       "value": 5
+      },
+      {
+       "name": "DIV_SEL_7",
+       "label": "Divide_by_64",
+       "value": 6
+      },
+      {
+       "name": "DIV_SEL_8",
+       "label": "Reserved",
+       "value": 7
+      }
+     ]
+    },
+    {
+     "name": "FB_SEL",
+     "offset": 7,
+     "width": 1,
+     "enum": [
+      {
+       "name": "FB_SEL_0",
+       "label": "Divided Feedback",
+       "value": 0
+      },
+      {
+       "name": "FB_SEL_1",
+       "label": "Fundamental Feedback",
+       "value": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "addr": 37,
+   "name": "REG0025",
+   "reset": 7,
+   "width": 8,
+   "fields": [
+    {
+     "name": "RF_OUT_POWER",
+     "offset": 0,
+     "width": 2,
+     "enum": [
+      {
+       "name": "RF_OP_0",
+       "label": "-4dBm",
+       "value": 0
+      },
+      {
+       "name": "RF_OP_1",
+       "label": "-1dBm",
+       "value": 1
+      },
+      {
+       "name": "RF_OP_2",
+       "label": "+2dBm",
+       "value": 2
+      },
+      {
+       "name": "RF_OP_3",
+       "label": "+5dBm",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "name": "RF_EN",
+     "offset": 2,
+     "width": 1,
+     "enum": [
+      {
+       "name": "RF_EN_0",
+       "label": "RF Off",
+       "value": 0
+      },
+      {
+       "name": "RF_EN_1",
+       "label": "RF On",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "X2_EN",
+     "offset": 3,
+     "width": 1,
+     "enum": [
+      {
+       "name": "X2_EN_OFF",
+       "label": "X2 Off",
+       "value": 0
+      },
+      {
+       "name": "X2_EN_ON",
+       "label": "X2 On",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "X4_EN",
+     "offset": 4,
+     "width": 1,
+     "enum": [
+      {
+       "name": "X4_EN_OFF",
+       "label": "X4 Off",
+       "value": 0
+      },
+      {
+       "name": "X4_EN_ON",
+       "label": "X4 On",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "RF_DIVSEL_DB",
+     "offset": 5,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "RESERVED",
+     "offset": 6,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "MUTE_LD",
+     "offset": 7,
+     "width": 1,
+     "enum": [
+      {
+       "name": "EN000",
+       "label": "Mute Off",
+       "value": 0
+      },
+      {
+       "name": "EN001",
+       "label": "Mute On",
+       "value": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "addr": 38,
+   "name": "REG0026",
+   "reset": 32,
+   "width": 8,
+   "fields": [
+    {
+     "name": "BLEED_ICP",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 39,
+   "name": "REG0027",
+   "reset": 229,
+   "width": 8,
+   "fields": [
+    {
+     "name": "RF_PBS",
+     "offset": 0,
+     "width": 2,
+     "enum": [
+      {
+       "name": "RF_PBS_0",
+       "label": "RF_PBS_0",
+       "value": 0
+      },
+      {
+       "name": "RF_PBS_1",
+       "label": "RF_PBS_1",
+       "value": 1
+      },
+      {
+       "name": "RF_PBS_2",
+       "label": "RF_PBS_2",
+       "value": 2
+      },
+      {
+       "name": "RF_PBS_3",
+       "label": "RF_PBS_3",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "name": "VCOLDO_PD",
+     "offset": 2,
+     "width": 1,
+     "enum": [
+      {
+       "name": "VCOLDO_PD_0",
+       "label": "VCOLDO_PD_0",
+       "value": 0
+      },
+      {
+       "name": "VCOLDO_PD_1",
+       "label": "VCOLDO_PD_1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "BLEED_EN",
+     "offset": 3,
+     "width": 1,
+     "enum": [
+      {
+       "name": "B_EN_0",
+       "label": "Bleed Off",
+       "value": 0
+      },
+      {
+       "name": "B_EN_1",
+       "label": "Bleed On",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "BLEED_GATE",
+     "offset": 4,
+     "width": 1,
+     "enum": [
+      {
+       "name": "B_GATE_0",
+       "label": "B_GATE_0",
+       "value": 0
+      },
+      {
+       "name": "B_GATE_1",
+       "label": "B_GATE_1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "LDP",
+     "offset": 5,
+     "width": 1,
+     "enum": [
+      {
+       "name": "LDP_0",
+       "label": "LDP_0",
+       "value": 0
+      },
+      {
+       "name": "LDP_1",
+       "label": "LDP_1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "LD_BIAS",
+     "offset": 6,
+     "width": 2,
+     "enum": [
+      {
+       "name": "LD_BIAS_0",
+       "label": "LD_BIAS_0",
+       "value": 0
+      },
+      {
+       "name": "LD_BIAS_1",
+       "label": "LD_BIAS_1",
+       "value": 1
+      },
+      {
+       "name": "LD_BIAS_2",
+       "label": "LD_BIAS_2",
+       "value": 2
+      },
+      {
+       "name": "LD_BIAS_3",
+       "label": "LD_BIAS_3",
+       "value": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "addr": 40,
+   "name": "REG0028",
+   "reset": 131,
+   "width": 8,
+   "fields": [
+    {
+     "name": "LOL_EN",
+     "offset": 0,
+     "width": 1,
+     "enum": [
+      {
+       "name": "LOL_EN_0",
+       "label": "LOL_EN_0",
+       "value": 0
+      },
+      {
+       "name": "LOL_EN_1",
+       "label": "LOL_EN_1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "LD_COUNT",
+     "offset": 1,
+     "width": 2,
+     "enum": [
+      {
+       "name": "LD_COUNT_0",
+       "label": "LD_COUNT_0",
+       "value": 0
+      },
+      {
+       "name": "LD_COUNT_1",
+       "label": "LD_COUNT_1",
+       "value": 1
+      },
+      {
+       "name": "LD_COUNT_2",
+       "label": "LD_COUNT_2",
+       "value": 2
+      },
+      {
+       "name": "LD_COUNT_3",
+       "label": "LD_COUNT_3",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 3,
+     "width": 4,
+     "enum": []
+    },
+    {
+     "name": "DOUBLE_BUFF",
+     "offset": 7,
+     "width": 1,
+     "enum": [
+      {
+       "name": "DB_0",
+       "label": "DB_0",
+       "value": 0
+      },
+      {
+       "name": "DB_1",
+       "label": "DB_1",
+       "value": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "addr": 42,
+   "name": "REG002A",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "READ_SEL",
+     "offset": 0,
+     "width": 1,
+     "enum": [
+      {
+       "name": "READ_SEL_0",
+       "label": "READ_SEL_0",
+       "value": 0
+      },
+      {
+       "name": "READ_SEL_1",
+       "label": "READ_SEL_1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 1,
+     "width": 2,
+     "enum": []
+    },
+    {
+     "name": "LE_SEL",
+     "offset": 3,
+     "width": 1,
+     "enum": [
+      {
+       "name": "LE_SEL_0",
+       "label": "LE_SEL_0",
+       "value": 0
+      },
+      {
+       "name": "LE_SEL_1",
+       "label": "LE_SEL_1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 4,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "BLEED_POL",
+     "offset": 5,
+     "width": 1,
+     "enum": [
+      {
+       "name": "BLEED_NEG",
+       "label": "Negative",
+       "value": 0
+      },
+      {
+       "name": "BLEED_POS",
+       "label": "Positive",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 6,
+     "width": 2,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 43,
+   "name": "REG002B",
+   "reset": 1,
+   "width": 8,
+   "fields": [
+    {
+     "name": "SD_EN_FRAC0",
+     "offset": 0,
+     "width": 1,
+     "enum": [
+      {
+       "name": "SD_EN_FRAC_0",
+       "label": "Frac Mode",
+       "value": 0
+      },
+      {
+       "name": "SD_EN_FRAC_1",
+       "label": "Int Mode",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 1,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "SD_LOAD_ENB",
+     "offset": 2,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "RESERVED",
+     "offset": 3,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "VAR_MOD_EN",
+     "offset": 4,
+     "width": 1,
+     "enum": [
+      {
+       "name": "VM_EN_0",
+       "label": "Normal",
+       "value": 0
+      },
+      {
+       "name": "VM_EN_1",
+       "label": "Enable AUX SDM",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "LSB_P1",
+     "offset": 5,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "RESERVED",
+     "offset": 6,
+     "width": 2,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 44,
+   "name": "REG002C",
+   "reset": 68,
+   "width": 8,
+   "fields": [
+    {
+     "name": "DISABLE_ALC",
+     "offset": 0,
+     "width": 1,
+     "enum": [
+      {
+       "name": "DIS_ALC_0",
+       "label": "DIS_ALC_0",
+       "value": 0
+      },
+      {
+       "name": "DIS_ALC_1",
+       "label": "DIS_ALC_1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "VTUNE_CALSET_EN",
+     "offset": 1,
+     "width": 1,
+     "enum": [
+      {
+       "name": "VTUNE_CALSET_EN_0",
+       "label": "VTUNE_CALSET_EN_0",
+       "value": 0
+      },
+      {
+       "name": "VTUNE_CALSET_EN_1",
+       "label": "VTUNE_CALSET_EN_1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "ALC_REF_DAC_NOM_VCO1",
+     "offset": 2,
+     "width": 3,
+     "enum": [
+      {
+       "name": "ARD_NOM_D0",
+       "label": "ARD_NOM_D0",
+       "value": 0
+      },
+      {
+       "name": "ARD_NOM_D1",
+       "label": "ARD_NOM_D1",
+       "value": 1
+      },
+      {
+       "name": "ARD_NOM_D2",
+       "label": "ARD_NOM_D2",
+       "value": 2
+      },
+      {
+       "name": "ARD_NOM_D3",
+       "label": "ARD_NOM_D3",
+       "value": 3
+      },
+      {
+       "name": "ARD_NOM_D4",
+       "label": "ARD_NOM_D4",
+       "value": 4
+      },
+      {
+       "name": "ARD_NOM_D5",
+       "label": "ARD_NOM_D5",
+       "value": 5
+      },
+      {
+       "name": "ARD_NOM_D6",
+       "label": "ARD_NOM_D6",
+       "value": 6
+      },
+      {
+       "name": "ARD_NOM_D7",
+       "label": "ARD_NOM_D7",
+       "value": 7
+      }
+     ]
+    },
+    {
+     "name": "ALC_REF_DAC_LO_VCO1",
+     "offset": 5,
+     "width": 1,
+     "enum": [
+      {
+       "name": "ALC_REF_D0",
+       "label": "ALC_REF_D0",
+       "value": 0
+      },
+      {
+       "name": "ALC_REF_D1",
+       "label": "ALC_REF_D1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "ALC_RECT_SELECT_VCO1",
+     "offset": 6,
+     "width": 1,
+     "enum": [
+      {
+       "name": "ALC_RECT_D0",
+       "label": "ALC_RECT_D0",
+       "value": 0
+      },
+      {
+       "name": "ALC_RECT_D1",
+       "label": "ALC_RECT_D1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 7,
+     "width": 1,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 45,
+   "name": "REG002D",
+   "reset": 17,
+   "width": 8,
+   "fields": [
+    {
+     "name": "ALC_REF_DAC_NOM_VCO2",
+     "offset": 0,
+     "width": 3,
+     "enum": [
+      {
+       "name": "ARD_NOM_C0",
+       "label": "ARD_NOM_C0",
+       "value": 0
+      },
+      {
+       "name": "ARD_NOM_C1",
+       "label": "ARD_NOM_C1",
+       "value": 1
+      },
+      {
+       "name": "ARD_NOM_C2",
+       "label": "ARD_NOM_C2",
+       "value": 2
+      },
+      {
+       "name": "ARD_NOM_C3",
+       "label": "ARD_NOM_C3",
+       "value": 3
+      },
+      {
+       "name": "ARD_NOM_C4",
+       "label": "ARD_NOM_C4",
+       "value": 4
+      },
+      {
+       "name": "ARD_NOM_C5",
+       "label": "ARD_NOM_C5",
+       "value": 5
+      },
+      {
+       "name": "ARD_NOM_C6",
+       "label": "ARD_NOM_C6",
+       "value": 6
+      },
+      {
+       "name": "ARD_NOM_C7",
+       "label": "ARD_NOM_C7",
+       "value": 7
+      }
+     ]
+    },
+    {
+     "name": "ALC_REF_DAC_LO_VCO2",
+     "offset": 3,
+     "width": 1,
+     "enum": [
+      {
+       "name": "ALC_REF_C0",
+       "label": "ALC_REF_C0",
+       "value": 0
+      },
+      {
+       "name": "ALC_REF_C1",
+       "label": "ALC_REF_C1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "ALC_RECT_SELECT_VCO2",
+     "offset": 4,
+     "width": 1,
+     "enum": [
+      {
+       "name": "ALC_RECT_C0",
+       "label": "ALC_RECT_C0",
+       "value": 0
+      },
+      {
+       "name": "ALC_RECT_C1",
+       "label": "ALC_RECT_C1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 5,
+     "width": 2,
+     "enum": []
+    },
+    {
+     "name": "RESERVED",
+     "offset": 7,
+     "width": 1,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 46,
+   "name": "REG002E",
+   "reset": 18,
+   "width": 8,
+   "fields": [
+    {
+     "name": "ALC_REF_DAC_NOM_VCO3",
+     "offset": 0,
+     "width": 3,
+     "enum": [
+      {
+       "name": "ARD_NOM_B0",
+       "label": "ARD_NOM_B0",
+       "value": 0
+      },
+      {
+       "name": "ARD_NOM_B1",
+       "label": "ARD_NOM_B1",
+       "value": 1
+      },
+      {
+       "name": "ARD_NOM_B3",
+       "label": "ARD_NOM_B3",
+       "value": 2
+      },
+      {
+       "name": "ARD_NOM_B4",
+       "label": "ARD_NOM_B4",
+       "value": 3
+      },
+      {
+       "name": "ARD_NOM_B5",
+       "label": "ARD_NOM_B5",
+       "value": 4
+      },
+      {
+       "name": "ARD_NOM_B6",
+       "label": "ARD_NOM_B6",
+       "value": 5
+      },
+      {
+       "name": "ARD_NOM_B7",
+       "label": "ARD_NOM_B7",
+       "value": 6
+      },
+      {
+       "name": "ARD_NOM_B8",
+       "label": "ARD_NOM_B8",
+       "value": 7
+      }
+     ]
+    },
+    {
+     "name": "ALC_REF_DAC_LO_VCO3",
+     "offset": 3,
+     "width": 1,
+     "enum": [
+      {
+       "name": "ALC_REF_B0",
+       "label": "ALC_REF_B0",
+       "value": 0
+      },
+      {
+       "name": "ALC_REF_B1",
+       "label": "ALC_REF_B1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "ALC_RECT_SELECT_VCO3",
+     "offset": 4,
+     "width": 1,
+     "enum": [
+      {
+       "name": "ALC_RECT_B0",
+       "label": "ALC_RECT_B0",
+       "value": 0
+      },
+      {
+       "name": "ALC_RECT_B1",
+       "label": "ALC_RECT_B1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 5,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "RESERVED",
+     "offset": 6,
+     "width": 2,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 47,
+   "name": "REG002F",
+   "reset": 148,
+   "width": 8,
+   "fields": [
+    {
+     "name": "ALC_REF_DAC_NOM_VCO4",
+     "offset": 0,
+     "width": 3,
+     "enum": [
+      {
+       "name": "ARD_NOM_A0",
+       "label": "ARD_NOM_A0",
+       "value": 0
+      },
+      {
+       "name": "ARD_NOM_A1",
+       "label": "ARD_NOM_A1",
+       "value": 1
+      },
+      {
+       "name": "ARD_NOM_A2",
+       "label": "ARD_NOM_A2",
+       "value": 2
+      },
+      {
+       "name": "ARD_NOM_A3",
+       "label": "ARD_NOM_A3",
+       "value": 3
+      },
+      {
+       "name": "ARD_NOM_A4",
+       "label": "ARD_NOM_A4",
+       "value": 4
+      },
+      {
+       "name": "ARD_NOM_A5",
+       "label": "ARD_NOM_A5",
+       "value": 5
+      },
+      {
+       "name": "ARD_NOM_A6",
+       "label": "ARD_NOM_A6",
+       "value": 6
+      },
+      {
+       "name": "ARD_NOM_A7",
+       "label": "ARD_NOM_A7",
+       "value": 7
+      }
+     ]
+    },
+    {
+     "name": "ALC_REF_DAC_LO_VCO4",
+     "offset": 3,
+     "width": 1,
+     "enum": [
+      {
+       "name": "ALC_REF_A0",
+       "label": "ALC_REF_A0",
+       "value": 0
+      },
+      {
+       "name": "ALC_REF_A1",
+       "label": "ALC_REF_A1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "ALC_RECT_SELECT_VCO4",
+     "offset": 4,
+     "width": 1,
+     "enum": [
+      {
+       "name": "ALC_RECT_A0",
+       "label": "ALC_RECT_A0",
+       "value": 0
+      },
+      {
+       "name": "ALC_RECT_A1",
+       "label": "ALC_RECT_A1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 5,
+     "width": 2,
+     "enum": []
+    },
+    {
+     "name": "SWITCH_LDO_3P3V_5V",
+     "offset": 7,
+     "width": 1,
+     "enum": [
+      {
+       "name": "PD_VCO_B_0",
+       "label": "PD_VCO_B_0",
+       "value": 0
+      },
+      {
+       "name": "PD_VCO_B_1",
+       "label": "PD_VCO_B_1",
+       "value": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "addr": 48,
+   "name": "REG0030",
+   "reset": 42,
+   "width": 8,
+   "fields": [
+    {
+     "name": "VCO_BAND_DIV",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 49,
+   "name": "REG0031",
+   "reset": 2,
+   "width": 8,
+   "fields": [
+    {
+     "name": "TIMEOUT",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 50,
+   "name": "REG0032",
+   "reset": 4,
+   "width": 8,
+   "fields": [
+    {
+     "name": "TIMEOUT",
+     "offset": 0,
+     "width": 2,
+     "enum": []
+    },
+    {
+     "name": "ADC_ENABLE",
+     "offset": 2,
+     "width": 1,
+     "enum": [
+      {
+       "name": "ADC_0",
+       "label": "ADC_0",
+       "value": 0
+      },
+      {
+       "name": "ADC_1",
+       "label": "ADC_1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "ADC_CONVERSION",
+     "offset": 3,
+     "width": 1,
+     "enum": [
+      {
+       "name": "ADC_CON_0",
+       "label": "ADC_CON_0",
+       "value": 0
+      },
+      {
+       "name": "ADC_CON_1",
+       "label": "ADC_CON_1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "ADC_CTS_CONV",
+     "offset": 4,
+     "width": 1,
+     "enum": [
+      {
+       "name": "ADC_CTS_CON_0",
+       "label": "ADC_CTS_CON_0",
+       "value": 0
+      },
+      {
+       "name": "ADC_CTS_CON_1",
+       "label": "ADC_CTS_CON_1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "ADC_FAST_CONV",
+     "offset": 5,
+     "width": 1,
+     "enum": [
+      {
+       "name": "ADC_FAST_CON_0",
+       "label": "ADC_FAST_CON_0",
+       "value": 0
+      },
+      {
+       "name": "ADC_FAST_CON_1",
+       "label": "ADC_FAST_CON_1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 6,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "ADC_MUX_SEL",
+     "offset": 7,
+     "width": 1,
+     "enum": [
+      {
+       "name": "ADC_MUX_SEL_0",
+       "label": "ADC_MUX_SEL_0",
+       "value": 0
+      },
+      {
+       "name": "ADC_MUX_SEL_1",
+       "label": "ADC_MUX_SEL_1",
+       "value": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "addr": 51,
+   "name": "REG0033",
+   "reset": 34,
+   "width": 8,
+   "fields": [
+    {
+     "name": "SYNTH_LOCK_TIMEOUT",
+     "offset": 0,
+     "width": 5,
+     "enum": []
+    },
+    {
+     "name": "VCO_FSM_READBACK",
+     "offset": 5,
+     "width": 3,
+     "enum": [
+      {
+       "name": "VCO_FSM_R_0",
+       "label": "Checkerboard",
+       "value": 0
+      },
+      {
+       "name": "VCO_FSM_R_1",
+       "label": "VCO_SEL & FSM_BAND_SEL",
+       "value": 1
+      },
+      {
+       "name": "VCO_FSM_R_2",
+       "label": "ALC_LUT_MUX",
+       "value": 2
+      },
+      {
+       "name": "VCO_FSM_R_3",
+       "label": "FSM_VCO_BIAS",
+       "value": 3
+      },
+      {
+       "name": "VCO_FSM_R_4",
+       "label": "FSN_VCO_SEL",
+       "value": 4
+      },
+      {
+       "name": "VCO_FSM_R_5",
+       "label": "ADCIN",
+       "value": 5
+      },
+      {
+       "name": "VCO_FSM_R_6",
+       "label": "VCO_BIAS_CODE",
+       "value": 6
+      },
+      {
+       "name": "VCO_FSM_R_7",
+       "label": "FSM_VTUNE_CAL",
+       "value": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "addr": 52,
+   "name": "REG0034",
+   "reset": 133,
+   "width": 8,
+   "fields": [
+    {
+     "name": "VCO_ALC_TIMEOUT",
+     "offset": 0,
+     "width": 5,
+     "enum": []
+    },
+    {
+     "name": "VCO_FSM_TEST_MODES",
+     "offset": 5,
+     "width": 3,
+     "enum": [
+      {
+       "name": "VCO_FSM_TM_0",
+       "label": "Normal Operation",
+       "value": 0
+      },
+      {
+       "name": "VCO_FSM_TM_1",
+       "label": "Overwrite VCO Core, Band & Bias",
+       "value": 1
+      },
+      {
+       "name": "VCO_FSM_TM_2",
+       "label": "Overwrite VCO Core & Band",
+       "value": 2
+      },
+      {
+       "name": "VCO_FSM_TM_3",
+       "label": "Overwrite VCO Bias",
+       "value": 3
+      },
+      {
+       "name": "VCO_FSM_TM_4",
+       "label": "Overwrite VCO Cal Voltage",
+       "value": 4
+      },
+      {
+       "name": "VCO_FSM_TM_5",
+       "label": "Overwrite of VCO Core",
+       "value": 5
+      },
+      {
+       "name": "VCO_FSM_TM_6",
+       "label": "Reserved",
+       "value": 6
+      },
+      {
+       "name": "VCO_FSM_TM_7",
+       "label": "Reserved.",
+       "value": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "addr": 53,
+   "name": "REG0035",
+   "reset": 250,
+   "width": 8,
+   "fields": [
+    {
+     "name": "ADC_CLK_DIVIDER",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 54,
+   "name": "REG0036",
+   "reset": 48,
+   "width": 8,
+   "fields": [
+    {
+     "name": "ICP_ADJUST_OFFSET",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 55,
+   "name": "REG0037",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "SI_BAND_SEL",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 56,
+   "name": "REG0038",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "SI_VCO_BIAS_CODE",
+     "offset": 0,
+     "width": 4,
+     "enum": []
+    },
+    {
+     "name": "SI_VCO_SEL",
+     "offset": 4,
+     "width": 4,
+     "enum": [
+      {
+       "name": "SI_VCO_SEL_0",
+       "label": "All Off",
+       "value": 0
+      },
+      {
+       "name": "SI_VCO_SEL_1",
+       "label": "VCO D",
+       "value": 1
+      },
+      {
+       "name": "SI_VCO_SEL_2",
+       "label": "VCO C",
+       "value": 2
+      },
+      {
+       "name": "SI_VCO_SEL_3",
+       "label": "VCO B",
+       "value": 4
+      },
+      {
+       "name": "SI_VCO_SEL_4",
+       "label": "VCO A",
+       "value": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "addr": 57,
+   "name": "REG0039",
+   "reset": 7,
+   "width": 8,
+   "fields": [
+    {
+     "name": "SI_VTUNE_CAL_SET",
+     "offset": 0,
+     "width": 4,
+     "enum": [
+      {
+       "name": "SI_VTUNE_CS_0",
+       "label": "SI_VTUNE_CS_0",
+       "value": 0
+      },
+      {
+       "name": "SI_VTUNE_CS_1",
+       "label": "SI_VTUNE_CS_1",
+       "value": 1
+      },
+      {
+       "name": "SI_VTUNE_CS_2",
+       "label": "SI_VTUNE_CS_2",
+       "value": 2
+      },
+      {
+       "name": "SI_VTUNE_CS_3",
+       "label": "SI_VTUNE_CS_3",
+       "value": 3
+      },
+      {
+       "name": "SI_VTUNE_CS_4",
+       "label": "SI_VTUNE_CS_4",
+       "value": 4
+      },
+      {
+       "name": "SI_VTUNE_CS_5",
+       "label": "SI_VTUNE_CS_5",
+       "value": 5
+      },
+      {
+       "name": "SI_VTUNE_CS_6",
+       "label": "SI_VTUNE_CS_6",
+       "value": 6
+      },
+      {
+       "name": "SI_VTUNE_CS_7",
+       "label": "SI_VTUNE_CS_7",
+       "value": 7
+      },
+      {
+       "name": "SI_VTUNE_CS_8",
+       "label": "SI_VTUNE_CS_8",
+       "value": 8
+      },
+      {
+       "name": "SI_VTUNE_CS_9",
+       "label": "SI_VTUNE_CS_9",
+       "value": 9
+      },
+      {
+       "name": "SI_VTUNE_CS_10",
+       "label": "SI_VTUNE_CS_10",
+       "value": 10
+      },
+      {
+       "name": "SI_VTUNE_CS_11",
+       "label": "SI_VTUNE_CS_11",
+       "value": 11
+      },
+      {
+       "name": "SI_VTUNE_CS_12",
+       "label": "SI_VTUNE_CS_12",
+       "value": 12
+      },
+      {
+       "name": "SI_VTUNE_CS_13",
+       "label": "SI_VTUNE_CS_13",
+       "value": 13
+      },
+      {
+       "name": "SI_VTUNE_CS_14",
+       "label": "SI_VTUNE_CS_14",
+       "value": 14
+      },
+      {
+       "name": "SI_VTUNE_CS_15",
+       "label": "SI_VTUNE_CS_15",
+       "value": 15
+      }
+     ]
+    },
+    {
+     "name": "VCO_FSM_TEST_MUX_SEL",
+     "offset": 4,
+     "width": 3,
+     "enum": [
+      {
+       "name": "VCO_FSM_TMS_0",
+       "label": "VCO_FSM_TMS_0",
+       "value": 0
+      },
+      {
+       "name": "VCO_FSM_TMS_1",
+       "label": "VCO_FSM_TMS_1",
+       "value": 1
+      },
+      {
+       "name": "VCO_FSM_TMS_2",
+       "label": "VCO_FSM_TMS_2",
+       "value": 2
+      },
+      {
+       "name": "VCO_FSM_TMS_3",
+       "label": "VCO_FSM_TMS_3",
+       "value": 3
+      },
+      {
+       "name": "VCO_FSM_TMS_4",
+       "label": "VCO_FSM_TMS_4",
+       "value": 4
+      },
+      {
+       "name": "VCO_FSM_TMS_5",
+       "label": "VCO_FSM_TMS_5",
+       "value": 5
+      },
+      {
+       "name": "VCO_FSM_TMS_6",
+       "label": "VCO_FSM_TMS_6",
+       "value": 6
+      },
+      {
+       "name": "VCO_FSM_TMS_7",
+       "label": "VCO_FSM_TMS_7",
+       "value": 7
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 7,
+     "width": 1,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 58,
+   "name": "REG003A",
+   "reset": 85,
+   "width": 8,
+   "fields": [
+    {
+     "name": "ADC_OFFSET",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 61,
+   "name": "REG003D",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "RESERVED",
+     "offset": 0,
+     "width": 6,
+     "enum": []
+    },
+    {
+     "name": "SD_RESET",
+     "offset": 6,
+     "width": 1,
+     "enum": [
+      {
+       "name": "SD_RESET_0",
+       "label": "SD_RESET_0",
+       "value": 0
+      },
+      {
+       "name": "SD_RESET_1",
+       "label": "SD_RESET_1",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 7,
+     "width": 1,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 62,
+   "name": "REG003E",
+   "reset": 12,
+   "width": 8,
+   "fields": [
+    {
+     "name": "RESERVED",
+     "offset": 0,
+     "width": 2,
+     "enum": []
+    },
+    {
+     "name": "CP_TMODE",
+     "offset": 2,
+     "width": 2,
+     "enum": [
+      {
+       "name": "CP_TMODE_0",
+       "label": "Tristate",
+       "value": 0
+      },
+      {
+       "name": "CP_TMODE_1",
+       "label": "Reserved",
+       "value": 1
+      },
+      {
+       "name": "CP_TMODE_2",
+       "label": "Reserved.",
+       "value": 2
+      },
+      {
+       "name": "CP_TMODE_3",
+       "label": "Normal",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 4,
+     "width": 4,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 63,
+   "name": "REG003F",
+   "reset": 128,
+   "width": 8,
+   "fields": [
+    {
+     "name": "CLK1_DIV",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 64,
+   "name": "REG0040",
+   "reset": 80,
+   "width": 8,
+   "fields": [
+    {
+     "name": "CLK1_DIV",
+     "offset": 0,
+     "width": 4,
+     "enum": []
+    },
+    {
+     "name": "TRM_IB_VCO_BUF",
+     "offset": 4,
+     "width": 3,
+     "enum": []
+    },
+    {
+     "name": "RESERVED",
+     "offset": 7,
+     "width": 1,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 65,
+   "name": "REG0041",
+   "reset": 40,
+   "width": 8,
+   "fields": [
+    {
+     "name": "CLK2_DIVIDER_1",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 66,
+   "name": "REG0042",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "CLK2_DIVIDER_1",
+     "offset": 0,
+     "width": 4,
+     "enum": []
+    },
+    {
+     "name": "CLK2_DIVIDER_2",
+     "offset": 4,
+     "width": 4,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 67,
+   "name": "REG0043",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "CLK2_DIVIDER_2",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 68,
+   "name": "REG0044",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "CLK2_DIVIDER_3",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 69,
+   "name": "REG0045",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "CLK2_DIVIDER_3",
+     "offset": 0,
+     "width": 4,
+     "enum": []
+    },
+    {
+     "name": "CLK2_DIVIDER_4",
+     "offset": 4,
+     "width": 4,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 70,
+   "name": "REG0046",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "CLK2_DIVIDER_4",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 71,
+   "name": "REG0047",
+   "reset": 192,
+   "width": 8,
+   "fields": [
+    {
+     "name": "CLK2_DIV_MODE",
+     "offset": 0,
+     "width": 2,
+     "enum": []
+    },
+    {
+     "name": "INTERRUPT",
+     "offset": 2,
+     "width": 2,
+     "enum": [
+      {
+       "name": "INTERRUPT_0",
+       "label": "INTERRUPT_0",
+       "value": 0
+      },
+      {
+       "name": "INTERRUPT_1",
+       "label": "INTERRUPT_1",
+       "value": 1
+      },
+      {
+       "name": "INTERRUPT_2",
+       "label": "INTERRUPT_2",
+       "value": 2
+      },
+      {
+       "name": "INTERRUPT_3",
+       "label": "INTERRUPT_3",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 4,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "TRM_RESD_VCO_MUX",
+     "offset": 5,
+     "width": 3,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 82,
+   "name": "REG0052",
+   "reset": 244,
+   "width": 8,
+   "fields": [
+    {
+     "name": "RESERVED",
+     "offset": 0,
+     "width": 2,
+     "enum": []
+    },
+    {
+     "name": "TRM_RESCI_VCO_BUF",
+     "offset": 2,
+     "width": 3,
+     "enum": []
+    },
+    {
+     "name": "TRM_RESD_VCO_BUF",
+     "offset": 5,
+     "width": 3,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 108,
+   "name": "REG006C",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "RESERVED",
+     "offset": 0,
+     "width": 2,
+     "enum": []
+    },
+    {
+     "name": "MASTER_RESET",
+     "offset": 2,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "RESERVED",
+     "offset": 3,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "RESERVED",
+     "offset": 4,
+     "width": 2,
+     "enum": []
+    },
+    {
+     "name": "RESERVED",
+     "offset": 6,
+     "width": 2,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 110,
+   "name": "REG006E",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "VCO_DATA_READBACK",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 111,
+   "name": "REG006F",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "VCO_DATA_READBACK",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 112,
+   "name": "REG0070",
+   "reset": 3,
+   "width": 8,
+   "fields": [
+    {
+     "name": "BIAS_SEL_X2",
+     "offset": 0,
+     "width": 2,
+     "enum": [
+      {
+       "name": "BIAS_SEL_X2_0",
+       "label": "0",
+       "value": 0
+      },
+      {
+       "name": "BIAS_SEL_X2_1",
+       "label": "1",
+       "value": 1
+      },
+      {
+       "name": "BIAS_SEL_X2_2",
+       "label": "2",
+       "value": 2
+      },
+      {
+       "name": "BIAS_SEL_X2_3",
+       "label": "3",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 2,
+     "width": 3,
+     "enum": []
+    },
+    {
+     "name": "BAND_SEL_X2",
+     "offset": 5,
+     "width": 3,
+     "enum": [
+      {
+       "name": "BAND_SEL_X2_0",
+       "label": "0",
+       "value": 0
+      },
+      {
+       "name": "BAND_SEL_X2_1",
+       "label": "1",
+       "value": 1
+      },
+      {
+       "name": "BAND_SEL_X2_2",
+       "label": "2",
+       "value": 2
+      },
+      {
+       "name": "BAND_SEL_X2_3",
+       "label": "3",
+       "value": 3
+      },
+      {
+       "name": "BAND_SEL_X2_4",
+       "label": "4",
+       "value": 4
+      },
+      {
+       "name": "BAND_SEL_X2_5",
+       "label": "5",
+       "value": 5
+      },
+      {
+       "name": "BAND_SEL_X2_6",
+       "label": "6",
+       "value": 6
+      },
+      {
+       "name": "BAND_SEL_X2_7",
+       "label": "7",
+       "value": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "addr": 113,
+   "name": "REG0071",
+   "reset": 96,
+   "width": 8,
+   "fields": [
+    {
+     "name": "BIAS_X4",
+     "offset": 0,
+     "width": 2,
+     "enum": [
+      {
+       "name": "BIAS_X4_0",
+       "label": "0",
+       "value": 0
+      },
+      {
+       "name": "BIAS_X4_1",
+       "label": "1",
+       "value": 1
+      },
+      {
+       "name": "BIAS_X4_2",
+       "label": "2",
+       "value": 2
+      },
+      {
+       "name": "BIAS_X4_3",
+       "label": "3",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 2,
+     "width": 3,
+     "enum": []
+    },
+    {
+     "name": "BAND_SEL_X4",
+     "offset": 5,
+     "width": 3,
+     "enum": [
+      {
+       "name": "BAND_SEL_X4_0",
+       "label": "0",
+       "value": 0
+      },
+      {
+       "name": "BAND_SEL_X4_1",
+       "label": "1",
+       "value": 1
+      },
+      {
+       "name": "BAND_SEL_X4_2",
+       "label": "2",
+       "value": 2
+      },
+      {
+       "name": "BAND_SEL_X4_3",
+       "label": "3",
+       "value": 3
+      },
+      {
+       "name": "BAND_SEL_X4_4",
+       "label": "4",
+       "value": 4
+      },
+      {
+       "name": "BAND_SEL_X4_5",
+       "label": "5",
+       "value": 5
+      },
+      {
+       "name": "BAND_SEL_X4_6",
+       "label": "6",
+       "value": 6
+      },
+      {
+       "name": "BAND_SEL_X4_7",
+       "label": "7",
+       "value": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "addr": 114,
+   "name": "REG0072",
+   "reset": 50,
+   "width": 8,
+   "fields": [
+    {
+     "name": "RESERVED",
+     "offset": 0,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "Coupled_VCO",
+     "offset": 1,
+     "width": 1,
+     "enum": [
+      {
+       "name": "COUPLED_VCO_0",
+       "label": "Low Current",
+       "value": 0
+      },
+      {
+       "name": "COUPLED_VCO_1",
+       "label": "Normal Current",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 2,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "PDB_AUX",
+     "offset": 3,
+     "width": 1,
+     "enum": [
+      {
+       "name": "PDB_AUX_OFF",
+       "label": "AUX RF Off",
+       "value": 0
+      },
+      {
+       "name": "PDB_AUX_ON",
+       "label": "AUX RF On",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "POUT_AUX",
+     "offset": 4,
+     "width": 2,
+     "enum": [
+      {
+       "name": "POUT_AUX_0",
+       "label": "-4dBm",
+       "value": 0
+      },
+      {
+       "name": "POUT_AUX_1",
+       "label": "-1dBm",
+       "value": 1
+      },
+      {
+       "name": "POUT_AUX_2",
+       "label": "+2dBm",
+       "value": 2
+      },
+      {
+       "name": "POUT_AUX_3",
+       "label": "+5dBm",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "name": "AUX_FREQ_SEL",
+     "offset": 6,
+     "width": 1,
+     "enum": [
+      {
+       "name": "AUX_FREQ_SEL_0",
+       "label": "Divided Output",
+       "value": 0
+      },
+      {
+       "name": "AUX_FREQ_SEL_1",
+       "label": "VCO Output",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "name": "RESERVED",
+     "offset": 7,
+     "width": 1,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 115,
+   "name": "REG0073",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "LD_DIV",
+     "offset": 0,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "PD_NDIV",
+     "offset": 1,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "ADC_CLK_DISABLE",
+     "offset": 2,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "RESERVED",
+     "offset": 3,
+     "width": 5,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 121,
+   "name": "REG0079",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "COUNTER_READBACK",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 122,
+   "name": "REG007A",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "COUNTER_READBACK",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 123,
+   "name": "REG007B",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "COUNTER_READBACK",
+     "offset": 0,
+     "width": 8,
+     "enum": []
+    }
+   ]
+  },
+  {
+   "addr": 124,
+   "name": "REG007C",
+   "reset": 0,
+   "width": 8,
+   "fields": [
+    {
+     "name": "LOCK_DETECT_READBACK",
+     "offset": 0,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "FSM_BUSY_READBACK",
+     "offset": 1,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "ADC_BUSY_READBACK",
+     "offset": 2,
+     "width": 1,
+     "enum": []
+    },
+    {
+     "name": "RESERVED",
+     "offset": 3,
+     "width": 5,
+     "enum": []
+    }
+   ]
+  }
+ ]
+}
